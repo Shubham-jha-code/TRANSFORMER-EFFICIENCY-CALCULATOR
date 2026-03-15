@@ -163,7 +163,7 @@ Developed a MATLAB-based Transformer Efficiency Analysis Tool incorporating load
 
 ## 👨‍💻 Author
 
-**Rohan Vishwakarma**  
+**Shubham Jha**  
 Electrical Engineering Student  
 
 ---
